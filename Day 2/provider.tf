@@ -1,3 +1,4 @@
-provider "aws" "ec2" {
-    
+provider "aws" {
+region = "ap-south-1"
+profile = "dev"
 }
