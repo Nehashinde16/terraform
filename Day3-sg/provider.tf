@@ -1,4 +1,4 @@
 provider "aws" { 
-    region = "ap_south_1"
+    region = "ap-south-1"
     profile = "dev"
 }
